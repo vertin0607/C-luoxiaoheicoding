@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/background.gif</file>
+        <file>res/cat.gif</file>
+        <file>res/game.png</file>
+        <file>res/list.png</file>
+        <file>res/shop.png</file>
+        <file>res/choose.jpg</file>
+        <file>res/back.png</file>
+        <file>res/heixiu.png</file>
+        <file>res/code.png</file>
+        <file>res/ggame.png</file>
+        <file>res/bat.png</file>
+        <file>res/dilei.jpg</file>
+        <file>res/liwu.png</file>
+        <file>res/1.jpg</file>
+        <file>res/2.jpg</file>
+        <file>res/3.jpg</file>
+        <file>res/4.jpg</file>
+        <file>res/5.jpg</file>
+        <file>res/6.jpg</file>
+    </qresource>
+</RCC>
